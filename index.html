@@ -1,11 +1,96 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>My Final Task</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Technology in Education - Mariam</title>
+<style>
+body { font-family: Arial, sans-serif; background-color: #f0f4ff; color: #222; margin: 0; padding: 0; text-align: center; }
+header { background: #4a6cf7; color: white; padding: 25px; }
+header h1 { margin: 0; }
+main { padding: 20px; max-width: 800px; margin: auto; text-align: left; }
+img { width: 100%; border-radius: 12px; }
+button { background: #4a6cf7; color: white; border: none; padding: 12px 18px; margin: 8px; border-radius: 8px; font-size: 16px; cursor: pointer; }
+button:hover { background: #2f4fd0; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; background: white; }
+th, td { border: 1px solid #ccc; padding: 10px; text-align: center; }
+th { background: #4a6cf7; color: white; }
+footer { background: #222; color: white; padding: 15px; margin-top: 20px; }
+</style>
 </head>
 <body>
-<h1>Hello, I'm Mariam</h1>
-<p>This is my final task website.</p>
-<button>Click Me</button>
+
+<header>
+<h1>Technology in Education</h1>
+<p>By Mariam | My Final Task</p>
+</header>
+
+<main>
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80" alt="Students learning with technology">
+
+<h2>Introduction</h2>
+<p>Technology has changed the way students learn. Today, students can learn from anywhere using phones, tablets, and computers. It makes learning easier, more fun, and more interactive.</p>
+
+<h2>Benefits of Technology in Education</h2>
+<ul>
+<li>Learning becomes more interactive and fun</li>
+<li>Students can access information quickly</li>
+<li>Online learning helps students study at any time</li>
+<li>Teachers can use videos and quizzes to explain lessons</li>
+</ul>
+
+<h2>Challenges</h2>
+<ol>
+<li>Too much screen time</li>
+<li>Internet distraction</li>
+<li>Not all students have devices</li>
+</ol>
+
+<h2>Comparison Table</h2>
+<table>
+<tr><th>Traditional Learning</th><th>Technology Learning</th></tr>
+<tr><td>Books only</td><td>Books + Videos + Apps</td></tr>
+<tr><td>In classroom only</td><td>Anywhere, anytime</td></tr>
+<tr><td>Slow feedback</td><td>Instant feedback</td></tr>
+</table>
+
+<h2>Try It - Interactive Part</h2>
+<p>Click the buttons below to try JavaScript:</p>
+<button onclick="welcome()">Click for Welcome Message</button>
+<button onclick="changeBackground()">Change Background Color</button>
+<button onclick="showHide()">Show / Hide Extra Info</button>
+
+<div id="extra" style="display:none; background:white; padding:15px; border-radius:10px; margin-top:10px;">
+<p><b>Did you know?</b> Studies show that students who use technology in a balanced way can understand lessons faster and remember them longer.</p>
+<p><a href="https://www.unesco.org/en/digital-education" target="_blank">Learn more from UNESCO</a></p>
+</div>
+
+<h2>Conclusion</h2>
+<p>Technology is a powerful tool in education. When used correctly, it helps students learn better and prepares them for the future.</p>
+</main>
+
+<footer>
+<p>Made by Mariam - Final Task 2026</p>
+</footer>
+
+<script>
+function welcome() {
+  alert("Welcome to my website! Thank you for visiting my research about Technology in Education.");
+}
+function changeBackground() {
+  let colors = ["#f0f4ff", "#fff3cd", "#d4edda", "#f8d7da", "#e2e3ff"];
+  let random = colors[Math.floor(Math.random() * colors.length)];
+  document.body.style.backgroundColor = random;
+}
+function showHide() {
+  let box = document.getElementById("extra");
+  if (box.style.display === "none") {
+    box.style.display = "block";
+  } else {
+    box.style.display = "none";
+  }
+}
+</script>
+
 </body>
 </html>
